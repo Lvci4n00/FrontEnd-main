@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Hardware Hub: venta de hardware, catálogo y ofertas. GPUs y procesadores a buen precio." />
+  <title>Hardware Hub | Venta de Hardware 2026</title>
+  <link rel="icon" type="image/x-icon" href="images/ICONO.ico" />
+  <link rel="stylesheet" href="Css/styles.css" />
+</head>
+<!--
+  index.html - Plantilla principal de Hardware Hub.
+  Contenido:
+    - Cabecera con navegación y acciones de autenticación.
+    - Secciones principales: inicio, catálogo, ofertas, tarjetas, procesadores.
+    - Formularios de registro, login y contacto 
+  Comentarios añadidos en español para facilitar mantenimiento.
+-->
+
+<body>
+  <header class="site-header">
+    <!-- Cabecera: logo, navegación principal y botones de autenticación -->
+    <div class="container">
+      <h1 class="site-title">Hardware Hub</h1>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="auth-actions">
+        <a class="btn auth-btn" href="#login">Iniciar sesión</a>
+        <a class="btn auth-btn" href="#register">Registrarse</a>
+        <a class="btn auth-btn" href="#contactForm">Contactar</a>
+      </div>
+      <button id="logoutBtn" class="btn" style="display:none; margin-left:.5rem;">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <!-- Contenido principal: secciones de inicio, catálogo, productos y formularios -->
+  <main id="main" class="container">
+    <section id="inicio" class="section">
+      <div id="userMessage" class="user-message" aria-live="polite"></div>
+      <h2>Bienvenido a Hardware Hub</h2>
+      <!-- Carrusel de productos -->
+      <div class="hero-carousel" aria-roledescription="carousel" aria-label="PCs armados destacados">
+        <div class="carousel-track">
+          <a class="carousel-slide" href="#o1-title">
+            <img src="images/primera-imagen-carrusel.png" alt="Primera imagen carrusel" loading="lazy" />
+          </a>
+          <a class="carousel-slide" href="#o2-title">
+            <img src="images/segunda-imagen-carrusel.png" alt="Segunda imagen carrusel" loading="lazy" />
+          </a>
+          <a class="carousel-slide" href="#o3-title">
+            <img src="images/tercera-imagen-carrusel.png" alt="Tercera imagen carrusel" loading="lazy" />
+          </a>
+        </div>
+      </div>
+
+      <p>Tu página confiable de componentes para computadora: en Hardware Hub ofrecemos una selección curada de piezas nuevas y reacondicionadas, guías de compatibilidad, comparativas y soporte técnico experto para ayudarte a elegir la mejor configuración según tu uso. Encuentra las mejores ofertas, reseñas de producto y asesoría para armar, actualizar o optimizar tu equipo.</p>
+    </section>
+
+    <section id="catalogo" class="section">
+      <!-- Sección: Productos Destacados (tarjetas con imagen, descripción y botón) -->
+      <header class="section-header">
+        <h2>Productos Destacados</h2>
+      </header>
+
+      <div class="grid">
+        <article class="producto" aria-labelledby="p1-title">
+          <h3 id="p1-title">Gigabyte GeForce RTX 2060 Windforce OC 6G</h3>
+          <img src="images/GPU.png" alt="Gigabyte GeForce RTX 2060" loading="lazy" width="300" />
+          <p>Gráficos potentes con Ray Tracing. Refrigeración Windforce. 6GB GDDR6.</p>
+          <p class="precio"><strong>Precio:</strong> $320.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="p2-title">
+          <h3 id="p2-title">Ryzen 7 5000</h3>
+          <img src="images/Ryzen%207.jpg" alt="Procesador AMD Ryzen 7" loading="lazy" width="300" />
+          <p>Procesador AMD para multitarea y videojuegos.</p>
+          <p class="precio"><strong>Precio:</strong> $180.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="p3-title">
+          <h3 id="p3-title">Disco Duro HDD 1TB</h3>
+          <img src="images/HDD.png" alt="Disco duro HDD de 1TB" loading="lazy" width="300" />
+          <p>Almacenamiento confiable para archivos, juegos y copias de seguridad.</p>
+          <p class="precio"><strong>Precio:</strong> $45.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="p4-title">
+          <h3 id="p4-title">Unidad SSD 1TB</h3>
+          <img src="images/SSD.png" alt="Unidad SSD de 1TB" loading="lazy" width="300" />
+          <p>Mayor velocidad de carga para sistema operativo, programas y juegos.</p>
+          <p class="precio"><strong>Precio:</strong> $75.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="p5-title">
+          <h3 id="p5-title">Fuente de Poder 650W 80 Plus</h3>
+          <img src="images/Fuente%20de%20poder.png" alt="Fuente de poder 650W" loading="lazy" width="300" />
+          <p>Potencia estable y eficiente para equipos gamer y de alto rendimiento.</p>
+          <p class="precio"><strong>Precio:</strong> $68.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="p6-title">
+          <h3 id="p6-title">Memoria RAM 16GB DDR4</h3>
+          <img src="images/RAM.png" alt="Memoria RAM de 16GB DDR4" loading="lazy" width="300" />
+          <p>Rendimiento fluido en multitarea, edición y gaming.</p>
+          <p class="precio"><strong>Precio:</strong> $52.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+      </div>
+    </section>
+
+    <div class="spacer"></div>
+
+    <section id="tarjetas" class="section">
+      <header class="section-header">
+        <h2>Tarjetas de Video</h2>
+      </header>
+
+      <div class="grid">
+        <article class="producto" aria-labelledby="g1-title">
+          <h3 id="g1-title">AMD Radeon RX 6500 XT</h3>
+          <img src="images/RX%206500%20XT.png" alt="AMD Radeon RX 6500 XT" loading="lazy" width="300" />
+          <p>Buenas prestaciones para 1080p en equipos compactos.</p>
+          <p class="precio"><strong>Precio:</strong> $220.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="g2-title">
+          <h3 id="g2-title">AMD Radeon RX 6700 XT</h3>
+          <img src="images/RX%206700XT.png" alt="AMD Radeon RX 6700 XT" loading="lazy" width="300" />
+          <p>Rendimiento sólido para 1440p y creación de contenido.</p>
+          <p class="precio"><strong>Precio:</strong> $580.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="g3-title">
+          <h3 id="g3-title">AMD Radeon RX 7600</h3>
+          <img src="images/RX%207600.png" alt="AMD Radeon RX 7600" loading="lazy" width="300" />
+          <p>Gran opción para gaming moderno a buen precio.</p>
+          <p class="precio"><strong>Precio:</strong> $420.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="g4-title">
+          <h3 id="g4-title">NVIDIA GTX 1650 SUPER</h3>
+          <img src="images/GTX%201650%20SUPER.png" alt="NVIDIA GTX 1650 SUPER" loading="lazy" width="300" />
+          <p>Económica y eficiente para gaming en 1080p.</p>
+          <p class="precio"><strong>Precio:</strong> $180.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="g5-title">
+          <h3 id="g5-title">NVIDIA GeForce RTX 3050</h3>
+          <img src="images/RTX3050.jpg" alt="NVIDIA GeForce RTX 3050" loading="lazy" width="300" />
+          <p>Entrada al trazado de rayos y DLSS para 1080p.</p>
+          <p class="precio"><strong>Precio:</strong> $260.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="g6-title">
+          <h3 id="g6-title">NVIDIA GeForce RTX 3070</h3>
+          <img src="images/RTX3070.png" alt="NVIDIA GeForce RTX 3070" loading="lazy" width="300" />
+          <p>Excelente para gaming en 1440p y cargas de trabajo GPU intensivas.</p>
+          <p class="precio"><strong>Precio:</strong> $950.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+      </div>
+    </section>
+
+    <div class="spacer"></div>
+
+    <section id="procesadores" class="section">
+      <header class="section-header">
+        <h2>Procesadores</h2>
+      </header>
+
+      <div class="grid">
+        <article class="producto" aria-labelledby="pr1-title">
+          <h3 id="pr1-title">Ryzen 3 3200G</h3>
+          <img src="images/Ryzen%203%203200g.jpg" alt="Ryzen 3 3200G" loading="lazy" width="300" />
+          <p>Procesador AMD Ryzen 3, ideal para sistemas de entrada.</p>
+          <p class="precio"><strong>Precio:</strong> $80.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="pr2-title">
+          <h3 id="pr2-title">Ryzen 5 3400G</h3>
+          <img src="images/Ryzen%205%203400g.jpg" alt="Ryzen 5 3400G" loading="lazy" width="300" />
+          <p>APU con gráficos integrados para gaming ligero.</p>
+          <p class="precio"><strong>Precio:</strong> $120.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="pr3-title">
+          <h3 id="pr3-title">Ryzen 5 5500</h3>
+          <img src="images/Ryzen%205%205500.jpg" alt="Ryzen 5 5500" loading="lazy" width="300" />
+          <p>Buen rendimiento en juegos y productividad.</p>
+          <p class="precio"><strong>Precio:</strong> $140.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="pr4-title">
+          <h3 id="pr4-title">Ryzen 5 5600</h3>
+          <img src="images/Ryzen%205%205600.jpg" alt="Ryzen 5 5600" loading="lazy" width="300" />
+          <p>Excelente relación precio/rendimiento para gaming.</p>
+          <p class="precio"><strong>Precio:</strong> $160.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="pr5-title">
+          <h3 id="pr5-title">Ryzen 5 8500G</h3>
+          <img src="images/ryzen%205%208500G.jpg" alt="Ryzen 5 8500G" loading="lazy" width="300" />
+          <p>APU de última generación con buen desempeño gráfico integrado.</p>
+          <p class="precio"><strong>Precio:</strong> $190.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="pr6-title">
+          <h3 id="pr6-title">Ryzen 7</h3>
+          <img src="images/Ryzen%207.jpg" alt="Ryzen 7" loading="lazy" width="300" />
+          <p>Procesador de alto rendimiento para multitarea y juegos exigentes.</p>
+          <p class="precio"><strong>Precio:</strong> $220.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="ofertas" class="section">
+      <header class="section-header">
+        <h2>Ofertas</h2>
+      </header>
+      <p>Revisa nuestras promociones y descuentos especiales.</p>
+      <div class="grid">
+        <article class="producto" aria-labelledby="o1-title">
+          <h3 id="o1-title">PC Escritorio Gamer Alpha</h3>
+          <img src="images/PC1.png" alt="PC Escritorio Gamer Alpha" loading="lazy" width="300" />
+          <p>Intel Core i5, 16GB RAM, GTX 1660, 512GB SSD. Ideal para gaming y streaming.</p>
+          <p class="precio"><strong>Precio:</strong> $1.250.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="o2-title">
+          <h3 id="o2-title">PC Escritorio Pro Beta</h3>
+          <img src="images/PC2.png" alt="PC Escritorio Pro Beta" loading="lazy" width="300" />
+          <p>AMD Ryzen 5, 16GB RAM, Radeon RX 6600, 1TB SSD. Rendimiento para creación de contenido.</p>
+          <p class="precio"><strong>Precio:</strong> $1.430.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="o3-title">
+          <h3 id="o3-title">PC Escritorio Office Gamma</h3>
+          <img src="images/PC3.png" alt="PC Escritorio Office Gamma" loading="lazy" width="300" />
+          <p>Intel Core i3, 8GB RAM, 256GB SSD. Perfecta para oficina y uso diario.</p>
+          <p class="precio"><strong>Precio:</strong> $720.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="o4-title">
+          <h3 id="o4-title">PC Escritorio Ultra Delta</h3>
+          <img src="images/PC4.png" alt="PC Escritorio Ultra Delta" loading="lazy" width="300" />
+          <p>AMD Ryzen 7, 32GB RAM, RTX 3070, 1TB NVMe. Para gaming extremo y tareas profesionales.</p>
+          <p class="precio"><strong>Precio:</strong> $3.200.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="o5-title">
+          <h3 id="o5-title">PC Escritorio Compact Sigma</h3>
+          <img src="images/PC5.png" alt="PC Escritorio Compact Sigma" loading="lazy" width="300" />
+          <p>Intel Core i5, 8GB RAM, integrada, 512GB SSD. Compacta y silenciosa para espacios reducidos.</p>
+          <p class="precio"><strong>Precio:</strong> $890.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+
+        <article class="producto" aria-labelledby="o6-title">
+          <h3 id="o6-title">PC Hatsune Miku Edition</h3>
+          <img src="images/PC%20HATSUNE%20MIKU.png" alt="PC Hatsune Miku Edition" loading="lazy" width="300" />
+          <p>Edición temática con gran rendimiento para gaming, streaming y setup personalizado.</p>
+          <p class="precio"><strong>Precio:</strong> $1.990.000</p>
+          <button type="button" class="btn">Comprar ahora</button>
+        </article>
+      </div>
+
+    </section>
+
+    <div class="spacer" style="height:20px;"></div>
+
+      <!-- Formularios de autenticación en el footer: registro e inicio de sesión (demo) -->
+      <div class="footer-auth-forms">
+        <section id="register" class="footer-form register-form" aria-labelledby="register-title">
+          <h3 id="register-title">Registrarse</h3>
+          <form id="registerForm">
+            <label for="reg-name">Nombre</label>
+            <input id="reg-name" name="name" type="text" required />
+
+            <label for="reg-email">Correo</label>
+            <input id="reg-email" name="email" type="email" required />
+
+            <label for="reg-password">Contraseña</label>
+            <input id="reg-password" name="password" type="password" required />
+
+            <label for="reg-password-confirm">Confirmar contraseña</label>
+            <input id="reg-password-confirm" name="passwordConfirm" type="password" required />
+
+            <button type="submit" class="btn">Crear cuenta</button>
+            <p id="registerMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section id="login" class="footer-form login-form" aria-labelledby="login-title">
+          <h3 id="login-title">Iniciar sesión</h3>
+          <form id="loginForm">
+            <label for="login-email">Correo</label>
+            <input id="login-email" name="email" type="email" required />
+
+            <label for="login-password">Contraseña</label>
+            <input id="login-password" name="password" type="password" required />
+
+            <button type="submit" class="btn">Entrar</button>
+            <p id="loginMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+ <section id="contacto" class="section contact">
+      <header class="section-header">
+        <h2>Contacto</h2>
+      </header>
+
+  <footer class="site-footer">
+    <hr />
+    <div class="container">
+      <p class="footer-title">Síguenos y contáctanos</p>
+
+      <nav aria-label="Redes sociales" class="social-links">
+        <a href="https://wa.me/123456789" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <span aria-hidden="true">|</span>
+        <a href="https://instagram.com/tu_usuario" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span aria-hidden="true">|</span>
+        <a href="https://facebook.com/tu_pagina" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </nav>
+
+      <p>Teléfono: <a href="tel:+123456789">+1 234 567 89</a></p>
+      <p>Dirección: Calle Falsa 123, Ciudad Ejemplo</p>
+      <p>Correo: <a href="mailto:info@hardwarehub.example">info@hardwarehub.example</a></p>
+
+      <div class="footer-auth-forms">
+        <form id="contactForm" class="contact-form" aria-labelledby="contact-form-title">
+          <h3 id="contact-form-title">Envíanos un mensaje</h3>
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" required />
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@correo.com" required />
+
+          <label for="subject">Asunto</label>
+          <input type="text" id="subject" name="subject" placeholder="Asunto del mensaje" required />
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+          <button type="submit" class="btn">Enviar mensaje</button>
+          <p id="contactSuccess" class="contact-success" role="status" aria-live="polite" hidden>Mensaje guardado correctamente.</p>
+        </form>
+      </div>
+    </div>
+  </footer>
+  <!-- Scripts: comportamiento de contacto, autenticación, carrusel y manejo de imágenes -->
+  <script src="js/contact.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/carousel-debug.js"></script>
+  <script src="js/images-fallback.js"></script>
+</body>
+</html>
